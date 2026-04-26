@@ -8,7 +8,13 @@
 
 1. Откройте вкладку «Поиск» (значок лупы)
 2. Введите название трека или исполнителя
-3. Нажмите на кнопку «Лупа» на клавиатуре
+3. Нажмите на кнопку «Лупа» на клавиатуре либо подождите пару секунд
+
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/1e9ecc94-2614-46bb-ac90-04f14509286f" />
+
+
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/e84ce4ab-a18e-4f2c-a44c-d2f11e4f0e1b" />
+
 
 ## Процесс поиска
 
@@ -26,6 +32,9 @@
 ## Очистка строки поиска
 
 Нажмите на «Крестик» справа в поле ввода — текст очистится.
+
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/9999450c-d8e7-4f92-ac8e-aae0afef3d6d" />
+
 
 ## Ошибки при поиске
 
