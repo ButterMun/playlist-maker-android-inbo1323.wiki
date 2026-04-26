@@ -1,4 +1,5 @@
 # Поиск треков
+Нажмите на значок лупы в главном меню.
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/89293d53-66de-4091-9a38-ff61ddebd1b3" />
 
