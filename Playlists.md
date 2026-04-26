@@ -4,6 +4,9 @@
 
 Откройте вкладку «Плейлисты» — здесь отображаются все ваши плейлисты.
 
+<img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/4bb6f8f4-ddd8-48d4-bb17-b6f064c8cc3a" />
+
+
 ## Создание плейлиста
 
 1. Нажмите на кнопку «+» или «Создать»
