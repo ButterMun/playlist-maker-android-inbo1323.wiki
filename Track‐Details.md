@@ -16,11 +16,17 @@
 Добавить в избранное:
 - Нажать на сердечко
 
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/c403f816-01ea-4815-af2e-4b489ee4eb16" />
+
+
 Удалить из избранного:
 - Нажать на закрашенное сердечко
 
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/690508a9-7d8c-4b70-89f2-e9de69ef45a4" />
+
 Добавить в плейлист:
 - Нажать «Добавить в плейлист» → выбрать плейлист
+
 
 ## Примечание
 
