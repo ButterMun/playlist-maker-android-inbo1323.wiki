@@ -12,13 +12,15 @@
 1. Откройте детали любого трека
 2. Нажмите на сердечко — оно закрасится
 
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0608ca3b-f7d3-4fbb-890f-247dd7fc2108" />
+
+
 ## Удаление трека из избранного
 
-Способ 1. На экране избранного:
-- Свайпните трек влево → «Удалить»
-
-Способ 2. В деталях трека:
 - Откройте трек → нажмите на закрашенное сердечко
+
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/2fa423d4-b50a-429a-a9b7-9b66ed3911ff" />
+
 
 ## Синхронизация
 
@@ -26,3 +28,5 @@
 - в результатах поиска
 - в деталях трека
 - в списке избранного
+
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/6f47a16c-fd74-4de1-965a-9fa5401eeaca" />
