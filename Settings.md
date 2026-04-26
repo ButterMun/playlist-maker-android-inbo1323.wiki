@@ -2,6 +2,9 @@
 
 Откройте вкладку «Настройки» (значок шестерёнки).
 
+<img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/ad5c661e-81cc-48d6-b893-3bf427d40a40" />
+
+
 ## Доступные функции
 
 ### Поделиться приложением
