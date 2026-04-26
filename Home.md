@@ -18,6 +18,9 @@
 - **Избранное** — сохранённые треки
 - **Настройки** — дополнительные функции
 
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/b3526952-60fe-4df6-a231-d09b72e8d3ef" />
+
+
 ## Технологии
 
 - Android 10+
