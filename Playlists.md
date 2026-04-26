@@ -10,7 +10,11 @@
 ## Создание плейлиста
 
 1. Нажмите на кнопку «+» или «Создать»
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/2cd240ce-d545-4ebb-9241-aced48f8ce7d" />
+
 2. Введите Название (обязательно)
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/340c6e34-a782-4171-8d85-1ec6a1690a47" />
+
 3. Введите Описание (необязательно)
 4. Нажмите «Сохранить»
 
@@ -18,7 +22,10 @@
 
 1. Откройте детали трека (через поиск или избранное)
 2. Нажмите «Добавить в плейлист»
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0a229916-9ace-4cfb-9a8c-3bf3984c605e" />
+
 3. Выберите нужный плейлист
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/f8798a8a-48cd-4253-ae02-1a71cd87bc61" />
 
 ## Просмотр плейлиста
 
