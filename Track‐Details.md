@@ -27,7 +27,7 @@
 Добавить в плейлист:
 - Нажать «Добавить в плейлист» → выбрать плейлист
 
-<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0cfdfa78-bd5d-4687-b547-a36a06e418af" />
+<img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/9691e69d-bb54-49cc-b426-0e8d58176280" />
 
 
 ## Примечание
