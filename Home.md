@@ -11,6 +11,7 @@
 - Настройки приложения
 
 ## Главный экран
+<img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/b3526952-60fe-4df6-a231-d09b72e8d3ef" />
 
 Навигация осуществляется через нижнее меню:
 - **Поиск** — поиск новых треков
@@ -18,7 +19,7 @@
 - **Избранное** — сохранённые треки
 - **Настройки** — дополнительные функции
 
-<img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/b3526952-60fe-4df6-a231-d09b72e8d3ef" />
+
 
 
 ## Технологии
