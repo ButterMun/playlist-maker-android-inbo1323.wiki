@@ -34,3 +34,5 @@ _Рисунок 3 - Удаление трека из избранного_
 - в списке избранного
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/6f47a16c-fd74-4de1-965a-9fa5401eeaca" />
+
+_Рисунок 4 - Вкладка "Избранное" после обновления_
