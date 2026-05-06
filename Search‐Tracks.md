@@ -3,6 +3,7 @@
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/89293d53-66de-4091-9a38-ff61ddebd1b3" />
 
+_Рисунок 1 - Экран поиска_
 
 ## Как выполнить поиск
 
@@ -12,9 +13,11 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/1e9ecc94-2614-46bb-ac90-04f14509286f" />
 
+_Рисунок 2 - Нажатие на поле ввода_
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/e84ce4ab-a18e-4f2c-a44c-d2f11e4f0e1b" />
 
+_Рисунок 3 - Поиск_
 
 ## Процесс поиска
 
@@ -35,6 +38,7 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/9999450c-d8e7-4f92-ac8e-aae0afef3d6d" />
 
+_Рисунок 3 - Кнопка очистки поиска_
 
 ## Ошибки при поиске
 
