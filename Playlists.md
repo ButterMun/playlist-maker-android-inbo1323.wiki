@@ -13,10 +13,12 @@ _Рисунок 1 - Вкладка "Избранное"_
 1. Нажмите на кнопку «+» или «Создать»
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/2cd240ce-d545-4ebb-9241-aced48f8ce7d" />
 
-_Рисунок 2 - Хо_
+_Рисунок 2 - Кнопка создания_
 
 2. Введите Название (обязательно)
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/340c6e34-a782-4171-8d85-1ec6a1690a47" />
+
+_Рисунок 3 - Ввод информации_
 
 3. Введите Описание (необязательно)
 4. Нажмите «Сохранить»
