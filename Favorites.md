@@ -6,6 +6,8 @@
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/9a4e3d42-8467-4db6-a533-b5c7356d2851" />
 
+_Рисунок 1 - Вкладка "Избранное"_
+
 
 ## Добавление трека в избранное
 
@@ -14,6 +16,7 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0608ca3b-f7d3-4fbb-890f-247dd7fc2108" />
 
+_Рисунок 2 - Добавление трека в избранное_
 
 ## Удаление трека из избранного
 
@@ -21,6 +24,7 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/2fa423d4-b50a-429a-a9b7-9b66ed3911ff" />
 
+_Рисунок 3 - Удаление трека из избранного_
 
 ## Синхронизация
 
