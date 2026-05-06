@@ -4,6 +4,7 @@
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/ad5c661e-81cc-48d6-b893-3bf427d40a40" />
 
+_Рисунок 1 - Экран настроек_
 
 ## Доступные функции
 
@@ -13,6 +14,7 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/8c15b66c-ec97-4d4f-96ea-b7b71543e6b6" />
 
+_Рисунок 2 - Кнопка "Поделиться приложением"_
 
 ### Написать разработчикам
 
@@ -23,6 +25,7 @@
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/6b8eecb6-3c20-4992-860f-e4827d835de0" />
 
+_Рисунок 2 - Кнопка "Написать разработчикам"_
 
 ### Пользовательское соглашение
 
