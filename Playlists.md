@@ -29,8 +29,12 @@ _Рисунок 3 - Ввод информации_
 2. Нажмите «Добавить в плейлист»
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0a229916-9ace-4cfb-9a8c-3bf3984c605e" />
 
+_Рисунок 4 - Кнопка добавления в плейлист_
+
 3. Выберите нужный плейлист
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/f8798a8a-48cd-4253-ae02-1a71cd87bc61" />
+
+_Рисунок 5 - Выбор нужного плейлиста_
 
 ## Просмотр плейлиста
 
@@ -45,10 +49,12 @@ _Рисунок 3 - Ввод информации_
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/9b488a77-4254-4651-93f2-3df72f454c94" />
 
-
+_Рисунок 6 - Удаление трека из плейлиста_
 ## Удаление плейлиста
 
 1. На экране списка плейлистов
 2. Длительное нажатие на плейлист → «Удалить»
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/0ff31caf-07ad-46b1-b666-faf6a6b4e453" />
+
+_Рисунок 7 - Удаление плейлиста_
