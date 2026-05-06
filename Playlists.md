@@ -6,11 +6,14 @@
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/4bb6f8f4-ddd8-48d4-bb17-b6f064c8cc3a" />
 
+_Рисунок 1 - Вкладка "Избранное"_
 
 ## Создание плейлиста
 
 1. Нажмите на кнопку «+» или «Создать»
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/2cd240ce-d545-4ebb-9241-aced48f8ce7d" />
+
+_Рисунок 2 - Хо_
 
 2. Введите Название (обязательно)
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/340c6e34-a782-4171-8d85-1ec6a1690a47" />
